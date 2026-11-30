@@ -55,9 +55,11 @@
     .price-card p { color: var(--muted); line-height: 1.5; }
     .price-card.digital p { color: #d9d9d9; }
     .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .pack { border: 1px solid var(--line); border-radius: 8px; padding: 26px; background: white; }
-    .pack strong { display: block; margin-bottom: 10px; font-size: 23px; }
-    .pack p { color: var(--muted); line-height: 1.55; }
+    .pack { border: 1px solid var(--line); border-top: 5px solid var(--pack-color); border-radius: 8px; padding: 22px; background: white; display: flex; flex-direction: column; min-height: 220px; }
+    .pack strong { display: block; margin-bottom: 8px; font-size: 21px; }
+    .pack p { color: var(--muted); line-height: 1.5; margin: 0 0 20px; }
+    .pack-price { margin-top: auto; font-size: 15px; font-weight: 800; }
+    .pack-price.free { color: #28663b; }
     .faq { max-width: 760px; }
     details { border-top: 1px solid var(--line); padding: 18px 0; }
     details:last-child { border-bottom: 1px solid var(--line); }
@@ -137,13 +139,20 @@
     <section class="section" id="pakete">
       <div class="section-heading">
         <div class="eyebrow">Fragenpakete</div>
-        <h2>Für jede Beziehung eine andere Richtung.</h2>
+        <h2>Neun Pakete. Jede Runde ein neuer Gesprächseinstieg.</h2>
       </div>
       <div class="packs">
-        <article class="pack"><strong>Zwischen besten Freunden</strong><p>Erinnerungen, gemeinsame Geschichten und Fragen, die Freundschaft leichter benennen.</p></article>
-        <article class="pack"><strong>Zwischen Generationen</strong><p>Herkunft, Lebenswege und das, was an die nächste Generation weitergegeben werden soll.</p></article>
-        <article class="pack"><strong>Zwischen Eltern und Kindern</strong><p>Persönliche Fragen, gemeinsame Erinnerungen und Gespräche über das, was weitergeht.</p></article>
+        <article class="pack" style="--pack-color:#C9A678"><strong>Zwischen uns — Probe</strong><p>Eine kleine Auswahl zum Ausprobieren.</p><span class="pack-price free">Kostenlos</span></article>
+        <article class="pack" style="--pack-color:#C9A678"><strong>Zwischen uns</strong><p>Wenn ihr euch schon kennt und tiefer gehen wollt.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#7C9885"><strong>Zwischen zwei</strong><p>Fragen für Paare.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#8B7355"><strong>Zwischen Generationen</strong><p>Über Eltern, Großeltern und das, was vor uns war.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#6B7A8F"><strong>Zwischen besten Freunden</strong><p>Vertrauen und geteilte Geschichte.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#6E5A6B"><strong>Zwischen den Laken</strong><p>Für Menschen, die miteinander schlafen.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#B07C5B"><strong>Zwischen Eltern und Kindern</strong><p>Was ihr euch noch sagen könnt.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#7A7E70"><strong>Zwischen Fremden</strong><p>Für ein Gespräch, das nicht oberflächlich bleibt.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#4A5868"><strong>Zwischen dir und dir</strong><p>Für ein Gespräch mit dir selbst.</p><span class="pack-price">2,99 € · einmalig</span></article>
       </div>
+      <p class="section-heading" style="margin-top:20px;font-size:14px">Preise können je nach Land und App-Store-Währung abweichen. Das Probe-Paket ist kostenlos.</p>
     </section>
 
     <section class="section">
