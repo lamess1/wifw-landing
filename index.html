@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Was ich dich fragen wollte ist ein App-Fragespiel für echte Gespräche mit Freunden, Familie und Generationen.">
   <title>Was ich dich fragen wollte – Fragen für echte Gespräche</title>
+  <link rel="icon" type="image/png" href="assets/logo-quadarat.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
@@ -38,6 +39,10 @@
     .hero-media { position: relative; }
     .hero-media img { width: 100%; max-height: 560px; object-fit: contain; border-radius: 8px; }
     .section { max-width: 1180px; margin: 0 auto; padding: 92px 24px; }
+    .screenshots { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; }
+    .screenshot { min-width: 0; margin: 0; }
+    .screenshot img { width: 100%; aspect-ratio: 1320 / 2868; object-fit: cover; border: 1px solid var(--line); border-radius: 8px; background: white; }
+    .screenshot figcaption { margin-top: 10px; font-size: 14px; font-weight: 700; color: var(--muted); }
     .section-heading { max-width: 720px; margin-bottom: 36px; }
     .section-heading h2 { margin: 10px 0 12px; font-size: clamp(34px, 5vw, 58px); line-height: 1.03; }
     .section-heading p { color: var(--muted); font-size: 18px; line-height: 1.55; }
@@ -75,6 +80,7 @@
       .hero-media { order: -1; }
       .hero-media img { max-height: 430px; }
       h1 { font-size: 48px; }
+      .screenshots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
       .features, .packs { grid-template-columns: 1fr; }
       .price-grid { grid-template-columns: 1fr; }
       .footer-inner { flex-direction: column; }
@@ -106,6 +112,36 @@
         <div class="hero-media">
           <img src="assets/opening.png" alt="Drei Personen beim gemeinsamen Gespräch">
         </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="screenshots-title">
+      <div class="section-heading">
+        <div class="eyebrow">Ein Blick in die App</div>
+        <h2 id="screenshots-title">Fragen, die euch ins Gespräch bringen.</h2>
+        <p>Entdecke Fragenpakete, Gesprächsfragen und Themen für unterschiedliche Menschen und Generationen.</p>
+      </div>
+      <div class="screenshots">
+        <figure class="screenshot">
+          <img src="assets/01_Fragenpakete_AppStore_1320x2868.png" alt="Übersicht der Fragenpakete in der App" loading="lazy">
+          <figcaption>Fragenpakete</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="assets/02_Frage_AppStore_1320x2868.png" alt="Eine Frage in der App" loading="lazy">
+          <figcaption>Eine Frage</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="assets/03_So_funktionierts_AppStore_1320x2868.png" alt="So funktioniert das Spiel" loading="lazy">
+          <figcaption>So funktioniert's</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="assets/04_Generationen_AppStore_1320x2868.png" alt="Fragen für mehrere Generationen" loading="lazy">
+          <figcaption>Für Generationen</figcaption>
+        </figure>
+        <figure class="screenshot">
+          <img src="assets/05_Freunde_AppStore_1320x2868.png" alt="Fragen für Freunde" loading="lazy">
+          <figcaption>Für Freunde</figcaption>
+        </figure>
       </div>
     </section>
 
