@@ -143,8 +143,12 @@
     .packs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .pack { border: 1px solid var(--line); border-top: 5px solid var(--pack-color); border-radius: 8px; padding: 22px; background: white; display: flex; flex-direction: column; min-height: 220px; }
     .pack strong { display: block; margin-bottom: 8px; font-size: 21px; }
+    .pack { position: relative; transition: box-shadow .15s ease, transform .15s ease; }
     .pack strong a { text-decoration: none; }
-    .pack strong a:hover { text-decoration: underline; }
+    .pack strong a::after { content: ''; position: absolute; inset: 0; border-radius: 8px; }
+    .pack:hover { box-shadow: 0 6px 18px rgba(0,0,0,.08); transform: translateY(-2px); }
+    .pack:hover .pack-more, .pack:focus-within .pack-more { text-decoration: underline; }
+    .pack-more { margin: -8px 0 16px; font-size: 15px; font-weight: 700; color: var(--ink); }
     .pack p { color: var(--muted); line-height: 1.5; margin: 0 0 20px; }
     .pack-price { margin-top: auto; font-size: 15px; font-weight: 800; }
     .pack-price.free { color: #28663b; }
@@ -266,15 +270,15 @@
         <h2>Neun Pakete für jeden Anlass und Beziehung.</h2>
       </div>
       <div class="packs">
-        <article class="pack" style="--pack-color:#C9A678"><strong>Zwischen uns — Probe</strong><p>Eine kleine Auswahl zum Ausprobieren.</p><span class="pack-price free">Kostenlos</span></article>
-        <article class="pack" style="--pack-color:#C9A678"><strong><a href="fragen/deep-talk-fragen.html">Zwischen uns</a></strong><p>Wenn ihr euch schon kennt und tiefer gehen wollt.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#7C9885"><strong><a href="fragen/fragen-fuer-paare.html">Zwischen zwei</a></strong><p>Fragen für Paare.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#8B7355"><strong><a href="fragen/fragen-an-grosseltern.html">Zwischen Generationen</a></strong><p>Über Eltern, Großeltern und das, was vor uns war.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#6B7A8F"><strong><a href="fragen/fragen-fuer-beste-freunde.html">Zwischen besten Freunden</a></strong><p>Vertrauen und geteilte Geschichte.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#6E5A6B"><strong><a href="fragen/intime-fragen-fuer-paare.html">Zwischen den Laken</a></strong><p>Für Menschen, die miteinander schlafen.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#B07C5B"><strong><a href="fragen/fragen-an-eltern.html">Zwischen Eltern und Kindern</a></strong><p>Was ihr euch noch sagen könnt.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#7A7E70"><strong><a href="fragen/fragen-zum-kennenlernen.html">Zwischen Fremden</a></strong><p>Für ein Gespräch, das nicht oberflächlich bleibt.</p><span class="pack-price">2,99 € · einmalig</span></article>
-        <article class="pack" style="--pack-color:#4A5868"><strong><a href="fragen/fragen-an-sich-selbst.html">Zwischen dir und dir</a></strong><p>Für ein Gespräch mit dir selbst.</p><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#C9A678"><strong><a href="fragen/deep-talk-fragen.html">Zwischen uns — Probe</a></strong><p>Eine kleine Auswahl zum Ausprobieren.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price free">Kostenlos</span></article>
+        <article class="pack" style="--pack-color:#C9A678"><strong><a href="fragen/deep-talk-fragen.html">Zwischen uns</a></strong><p>Wenn ihr euch schon kennt und tiefer gehen wollt.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#7C9885"><strong><a href="fragen/fragen-fuer-paare.html">Zwischen zwei</a></strong><p>Fragen für Paare.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#8B7355"><strong><a href="fragen/fragen-an-grosseltern.html">Zwischen Generationen</a></strong><p>Über Eltern, Großeltern und das, was vor uns war.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#6B7A8F"><strong><a href="fragen/fragen-fuer-beste-freunde.html">Zwischen besten Freunden</a></strong><p>Vertrauen und geteilte Geschichte.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#6E5A6B"><strong><a href="fragen/intime-fragen-fuer-paare.html">Zwischen den Laken</a></strong><p>Für Menschen, die miteinander schlafen.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#B07C5B"><strong><a href="fragen/fragen-an-eltern.html">Zwischen Eltern und Kindern</a></strong><p>Was ihr euch noch sagen könnt.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#7A7E70"><strong><a href="fragen/fragen-zum-kennenlernen.html">Zwischen Fremden</a></strong><p>Für ein Gespräch, das nicht oberflächlich bleibt.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
+        <article class="pack" style="--pack-color:#4A5868"><strong><a href="fragen/fragen-an-sich-selbst.html">Zwischen dir und dir</a></strong><p>Für ein Gespräch mit dir selbst.</p><span class="pack-more">Fragen ansehen →</span><span class="pack-price">2,99 € · einmalig</span></article>
       </div>
       <p class="section-heading" style="margin-top:20px;font-size:14px">Preise können je nach Land und App-Store-Währung abweichen. Das Probe-Paket ist kostenlos.</p>
     </section>
