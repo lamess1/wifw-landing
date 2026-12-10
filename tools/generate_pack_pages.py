@@ -186,8 +186,12 @@ def render(pack: dict, page: dict, all_packs: dict) -> str:
   <meta property="og:title" content="{e(page['title'])}">
   <meta property="og:description" content="{e(page['description'])}">
   <meta property="og:url" content="{url}">
-  <meta property="og:image" content="{BASE}assets/logo.png">
+  <meta property="og:image" content="{BASE}assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo der App Was ich dich fragen wollte">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{BASE}assets/og-image.png">
   <script type="application/ld+json">
   {json.dumps(breadcrumb, ensure_ascii=False)}
   </script>
