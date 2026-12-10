@@ -12,7 +12,7 @@ import json
 import sys
 from pathlib import Path
 
-BASE = "https://lamess1.github.io/wifw-landing/"
+BASE = "https://wasichdichfragenwollte.de/"
 APP_STORE = "https://apps.apple.com/de/app/was-ich-dich-fragen-wollte/id6830353100"
 APP_ID = "6830353100"
 
